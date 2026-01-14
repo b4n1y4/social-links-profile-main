@@ -1,0 +1,106 @@
+@font-face {
+  font-family: InterBold;
+  src: url("./assets/fonts/static/Inter-Bold.ttf");
+}
+
+@font-face {
+  font-family: Inter;
+  src: url("./assets/fonts/static/Inter-Regular.ttf");
+}
+
+@font-face {
+  font-family: InterSemiBold;
+  src: url("./assets/fonts/static/Inter-SemiBold.ttf");
+}
+
+:root {
+  --green: hsl(75, 94%, 57%);
+  --white: hsl(0, 0%, 100%);
+  --grey-700: hsl(0, 0%, 20%);
+  --grey-800: hsl(0, 0%, 12%);
+  --grey-900: hsl(0, 0%, 8%);
+  font-size: 14px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background-color: var(--grey-900);
+}
+
+.card {
+  background-color: var(--grey-800);
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1.5rem;
+  padding: 2rem;
+  min-width: 275px;
+  max-width: 300px;
+  border-radius: 0.875rem;
+}
+
+.avatar-img {
+  width: 80px;
+  aspect-ratio: 1/1;
+  border-radius: 100%;
+}
+
+.user-info-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.username {
+  color: var(--white);
+  font-family: "InterSemiBold";
+  font-size: 1.25rem;
+}
+
+.user-location {
+  text-decoration: none;
+  color: var(--green);
+  font-family: "InterSemiBold";
+  font-size: 0.75rem;
+}
+
+.about-user {
+  color: var(--white);
+  font-size: 0.875rem;
+  font-family: "Inter";
+}
+
+.links-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.list-item {
+  background-color: var(--grey-700);
+  padding: 0.75rem 0;
+  border-radius: 0.35rem;
+  text-decoration: none;
+  color: var(--white);
+  font-size: 0.75rem;
+  font-family: "InterSemiBold", sans-serif;
+  transition: background-color 0.05s linear, color 0.05s linear;
+}
+
+.list-item:hover {
+    background-color: var(--green);
+    color: var(--grey-800);
+}
